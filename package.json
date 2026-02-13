@@ -1,0 +1,15 @@
+{
+  "name": "aws-sqs",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@aws-sdk/client-sqs": "^3.989.0",
+    "express": "^5.2.1"
+  }
+}
